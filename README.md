@@ -31,7 +31,7 @@ Answer the following:
 *  ![original image](/Proof_Lab-4.png)
 
 ```
-evidence
+ ![original image](/Proof_Lab-4.png)
 ```
 
 ---
