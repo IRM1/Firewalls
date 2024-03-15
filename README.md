@@ -8,11 +8,27 @@
 Answer the following:
 
 * What port does the provided command open?
+* **ANS: **The provided commad open up port 1234.
 * What is a Bind Shell and a Reverse Shell (include the links you used in 
   your research!)
+* **ANS: **A bind shell allows remote command execution on a target computer over
+  the network by enabling an attacker to establish a service on it, to which they
+  can connect using the victim's IP address.Bind shell attacks open a gateway in the
+  victim's system and wait for the attacker to connect.
+
+  In the reverse shell, the attacker has the listener running on his/her machine and the
+  target connects to the attacker with a shell. So that attacker can access the target system.
+  Reference:
+  https://www.geeksforgeeks.org/difference-between-bind-shell-and-reverse-shell/
 * Which type of shell does this command open?
+* **ANS: **It will open a bind shell becuase this commad will run in aws which will open the 
+  connection/port so that the attacker can connect his system with the aws system and he 
+  will also require a ip address which you nedd for the bind shell. 
 * What/whose permissions does this shell provide?
+* **ANS: **This shell will provide the root user permissions
 * Give evidence of your malicious shell running a command:
+* **Evidence**
+*  ![original image](/Proof_Lab-4.png)
 
 ```
 evidence
