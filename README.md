@@ -27,11 +27,10 @@ Answer the following:
 * What/whose permissions does this shell provide?
 * **ANS: **This shell will provide the root user permissions
 * Give evidence of your malicious shell running a command:
-* **Evidence**
+* **Evidence:**
 *  ![original image](/Proof_Lab-4.png)
 
 ```
- ![original image](/Proof_Lab-4.png)
 ```
 
 ---
@@ -43,7 +42,14 @@ Answer the following:
 Please name your file `task2.rules`
 
 * Would this iptables firewall configuration (`task2.rules`) be considered a whitelist or blacklist?  Explain.
+* **ANS: ** It will be considred blacklist. Blacklist is rules which dont allow certain action in this case
+  ports to connect. We are blacklisting port 1234 which means any tacfic coming to 1234 will not be allowed. 
 * How did you verify that this worked?  Be verbose!
+* **Ans: ** I tried this 'rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/sh -i 2>&1 | nc -l 1234 >/tmp/f'
+  commad to run in the aws termnal again and then tried to connect again using my other linix terminal using 
+  'nc 18.212.247.182 1234' commad but was unable to therefore proviing that this rule wokes. Moreover 
+  if i saved this rule in the file name task2.rules which shows that any trafic comming from port 1234 should
+  not be accepted.
 
 ---
 
