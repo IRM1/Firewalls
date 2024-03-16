@@ -8,10 +8,10 @@
 Answer the following:
 
 * What port does the provided command open?
-* **ANS: **The provided commad open up port 1234.
+* **ANS:** The provided commad open up port 1234.
 * What is a Bind Shell and a Reverse Shell (include the links you used in 
   your research!)
-* **ANS: **A bind shell allows remote command execution on a target computer over
+* **ANS:** A bind shell allows remote command execution on a target computer over
   the network by enabling an attacker to establish a service on it, to which they
   can connect using the victim's IP address.Bind shell attacks open a gateway in the
   victim's system and wait for the attacker to connect.
@@ -21,11 +21,11 @@ Answer the following:
   Reference:
   https://www.geeksforgeeks.org/difference-between-bind-shell-and-reverse-shell/
 * Which type of shell does this command open?
-* **ANS: **It will open a bind shell becuase this commad will run in aws which will open the 
+* **ANS:** It will open a bind shell becuase this commad will run in aws which will open the 
   connection/port so that the attacker can connect his system with the aws system and he 
   will also require a ip address which you nedd for the bind shell. 
 * What/whose permissions does this shell provide?
-* **ANS: **This shell will provide the root user permissions
+* **ANS:** This shell will provide the root user permissions
 * Give evidence of your malicious shell running a command:
 * **Evidence:**
 *  ![original image](/Proof_Lab-4.png)
@@ -42,15 +42,15 @@ Answer the following:
 Please name your file `task2.rules`
 
 * Would this iptables firewall configuration (`task2.rules`) be considered a whitelist or blacklist?  Explain.
-* **ANS: ** It will be considred blacklist. Blacklist is rules which dont allow certain action in this case
+* **ANS:** It will be considred blacklist. Blacklist is rules which dont allow certain action in this case
   ports to connect. We are blacklisting port 1234 which means any tacfic coming to 1234 will not be allowed. 
 * How did you verify that this worked?  Be verbose!
-* **Ans: ** I tried this 'rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/sh -i 2>&1 | nc -l 1234 >/tmp/f'
+* **ANS:** I tried this `rm /tmp/f; mkfifo /tmp/f; cat /tmp/f | /bin/sh -i 2>&1 | nc -l 1234 >/tmp/f`
   commad to run in the aws termnal again and then tried to connect again using my other linix terminal using 
-  'nc 18.212.247.182 1234' commad but was unable to therefore proviing that this rule wokes. Moreover 
+  `nc 18.212.247.182 1234` commad but was unable to therefore proviing that this rule wokes. Moreover 
   if i saved this rule in the file name task2.rules which shows that any trafic comming from port 1234 should
   not be accepted.
-
+I
 ---
 
 ### Task 3: Any Port in a Storm
