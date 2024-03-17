@@ -61,9 +61,14 @@ Please name your file `task3.rules`
 
 Answer the following:
 
-* Would this iptables firewall configuration (`task3.rules`) be considered a whitelist or blacklist?  Explain.
+* Would this iptables firewall configuration (`task3.rules`) be considered a whitelist or blacklist?  Explain
+* **ANS:** It will be considred whitelist beacue in this list we have allowed the ports which can connect to AWS.
+  
 * Did you lock yourself out?
-  * If no: How did you verify that this worked?  
+  * If no: How did you verify that this worked?
+  * **ANS** I tried the same command used in task 1 but chnage the port instead of 1234 i used 8888,4567 and 2 3 other ports 
+    but was unable to connect with the terminal which shows the rules that i applied worked and i was still able to ssh beacuse 
+    i included that in white list.  
   * If yes: triage, what did you do wrong?  How would you fix it (paste a 
     new attempt at your `task3.rules` right here and try to fix your error)
 
