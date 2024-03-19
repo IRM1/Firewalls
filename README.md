@@ -23,9 +23,10 @@ Answer the following:
 * Which type of shell does this command open?
 * **ANS:** It will open a bind shell becuase this commad will run in aws which will open the 
   connection/port so that the attacker can connect his system with the aws system and he 
-  will also require a ip address which you nedd for the bind shell. 
+  will also require a ip address which you need for the bind shell. 
 * What/whose permissions does this shell provide?
-* **ANS:** This shell will provide the root user permissions
+* **ANS:** This shell will provide the root user permissions because by defualt to run sudo command
+  you dont need a password in this system.
 * Give evidence of your malicious shell running a command:
 * **Evidence:**
 *  ![original image](/Proof_Lab-4.png)
