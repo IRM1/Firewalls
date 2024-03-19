@@ -3,7 +3,6 @@
 :INPUT DROP [151:9069]
 :FORWARD ACCEPT [0:0]
 :OUTPUT ACCEPT [1403:117494]
--A INPUT -p tcp -m tcp --dport 1234 -j DROP
 -A INPUT -p tcp -m tcp --dport 22 -j ACCEPT
 COMMIT
 # Completed on Sun Mar 17 10:41:31 2024
